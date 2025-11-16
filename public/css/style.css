@@ -1,0 +1,123 @@
+body{ 
+  font-family: "Plus Jakarta Sans", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container{
+    flex: 1;
+}
+
+/* navbar */
+.navbar{
+    height: 5rem;
+    background-color: white;
+}
+
+.fa-compass{
+    font-size: 2rem;
+    color: #fe424d;
+}
+
+.nav-link {
+    color: #222222 !important;
+    opacity: 1;
+    transition: all 0.2s ease-in;
+}
+
+.nav-link:hover{
+    font-weight: 500;
+}
+
+
+
+
+/* footer */
+footer{
+    height: 10rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ebebeb;
+    gap: 0.7rem;
+}
+
+.f-info-socials i{
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.f-info-brand p{
+    font-weight: 500;
+}
+
+.f-info-terms a{
+    text-decoration: none;
+    color: #222222;
+}
+
+
+.f-info-terms a:hover{
+    text-decoration: underline;
+}
+
+/* cards */
+.row a{
+    text-decoration: none !important;
+}
+
+.home-card{
+    border: none !important;
+    transition: all 0.1s ease-in;
+}
+
+.home-card:hover{
+    transform: scale(1.005);
+}
+
+
+.home-card img{
+    border-radius: 1rem !important;
+}
+
+.card-body{
+    font-weight: 400 !important;
+}
+
+/* create page */
+.create-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+/* edit page */
+.edit-btn{
+    background-color: #fe424d !important;
+    border: none !important;
+}
+
+/* show page */
+.listing-card img{
+    height: 20rem !important;
+    border-radius: 1rem !important;
+}
+
+.listing-card {
+    border: none !important;
+}
+
+.buttons{
+    display: flex;
+    gap: 1rem;
+}
+.delete-btn{
+    border: none !important;
+}
+
+
+#map { 
+    height: 400px;
+    width: 800px; 
+}
